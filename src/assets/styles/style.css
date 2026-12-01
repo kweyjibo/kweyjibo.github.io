@@ -1,4 +1,6 @@
-@import "global/vars/colors.css";
+@import "colors/colors.css";
+@import "colors/colors-fallback.css";
+
 @import "global/vars/sizes/index.css";
 @import "global/fonts.css";
 @import "global/base.css";
