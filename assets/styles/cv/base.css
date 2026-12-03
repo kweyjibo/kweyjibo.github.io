@@ -1,16 +1,41 @@
-html {
-  height: auto;
+:root {
+  --title-main-color: #29241f;
+  --subtitle-color: #795b40;
+
+  --text-color: #453c33;
+  --secondary-text-color: #746b61;
+
+  --bg-color: #f5f5f5;
+
+  --link-color: #795b40;
+  --link-underline: #b5a18c;
+
+  /* Font */
+  --font-family: Arial, Helvetica, sans-serif;
+  --font-size: 16px;
+  --line-height: 1.5;
+
+  --border: 2px solid #eee8e1;
+  --border-dashed: 1px dashed #eee8e1;
 }
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: #534a41;
+html {
+  height: auto;
 }
 
 html,
 body {
   margin: 0;
   padding: 0;
+}
+
+body {
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+
+  color: var(--text-color);
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
 }
 
 a {
@@ -22,53 +47,33 @@ a {
   }
 }
 
-/* Const
--------------------------------------------------- */
+/* Reset defaults */
 
-:root {
-  --border: 2px solid #eee8e1;
-  --border-dashed: 1px dashed #eee8e1;
+h1,
+h2,
+h3,
+p {
+  margin: 0;
 }
 
-/* /Const*/
+/* /Reset defaults */
 
 /* Common
 -------------------------------------------------- */
-
-.bold {
-  font-weight: bold;
-}
-
-.mt-2x {
-  margin-top: 8px;
-}
-
-.mt-4x {
-  margin-top: 16px;
-}
-
-.mt-6x {
-  margin-top: 24px;
-}
-
-.mt-8x {
-  margin-top: 32px;
-}
 
 .cv {
   display: flex;
   flex-direction: column;
   justify-content: center;
-
-  background-color: #fff;
 }
 
-.cv p {
-  margin: 0;
-}
+.flex {
+  display: flex;
+  flex-direction: column;
 
-.cv p:not(:first-child) {
-  margin-top: 8px;
+  &.__gap-8x {
+    gap: 8px;
+  }
 }
 
 /* /Common */
@@ -86,16 +91,12 @@ a {
 }
 
 .cv-header_position {
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-    "Lucida Sans";
-
   color: #71675c;
 }
 
 .cv-header_contact {
   position: relative;
   padding-top: 4px;
-  font-family: Helvetica, sans-serif;
 }
 
 /* /Header
@@ -130,12 +131,10 @@ a {
 -------------------------------------------------- */
 
 .title {
-  padding-bottom: 12px;
+  padding-bottom: 8px;
   font-size: 18px;
   font-weight: bold;
   text-transform: uppercase;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-    "Lucida Sans";
 }
 
 .education-title {
@@ -166,9 +165,8 @@ a {
   font-weight: bold;
 }
 
-.item-time {
+.period {
   position: relative;
-  padding-bottom: 8px;
   font-size: 14px;
   color: #a2917d;
 }
@@ -202,18 +200,25 @@ a {
 
 /* /Summary */
 
+/* Aside */
+
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 20px;
+
+  background-color: #eee8e1;
+  color: #71675c;
+}
+
+/* /Aside */
+
 /* Content
 -------------------------------------------------- */
 
-.content_left,
-.content_right {
-  padding: 16px 20px;
+.content-right {
   box-sizing: border-box;
-}
-
-.content_left {
-  background-color: #eee8e1;
-  color: #71675c;
 }
 
 .bullet-list {
