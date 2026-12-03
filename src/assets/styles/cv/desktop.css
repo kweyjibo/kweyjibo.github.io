@@ -13,7 +13,7 @@
   }
 
   .cv-header_name {
-    font-size: 32px;
+    font-size: 26px;
     line-height: 36px;
   }
 
@@ -41,43 +41,36 @@
 -------------------------------------------------- */
 
   .title {
-    padding-bottom: 12px;
+    padding-bottom: 8px;
     font-size: 18px;
   }
 
   /* /Title */
+
+  /* Aside */
+
+  .aside {
+    width: 260px;
+  }
+
+  /* /Aside */
 
   /* Content
 -------------------------------------------------- */
 
   .content {
     display: flex;
+    gap: 20px;
   }
 
-  .content_left,
-  .content_right {
-    padding: 16px 20px;
-  }
-
-  .content_left {
-    width: 290px;
-  }
-
-  .content_right {
+  .content-right {
     flex: 1;
+    padding-top: 16px;
+    padding-bottom: 16px;
   }
   /* /Content */
 
-  .item-title_bold {
-    font-size: 18px;
-  }
-
-  .item-text {
-    padding-top: 8px;
-  }
-
   .item-time {
-    padding-top: 4px;
     padding-bottom: 8px;
     font-size: 14px;
   }
