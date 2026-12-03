@@ -1,10 +1,23 @@
-html {
-  height: auto;
+:root {
+  --title-main-color: #29241f;
+  --subtitle-color: #795b40;
+
+  --text-color: #453c33;
+  --secondary-text-color: #746b61;
+
+  --bg-color: #f5f5f5;
+
+  --link-color: #795b40;
+  --link-underline: #b5a18c;
+
+  /* Font */
+  --font-family: Arial, Helvetica, sans-serif;
+  --font-size: 16px;
+  --line-height: 1.5;
 }
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: #534a41;
+html {
+  height: auto;
 }
 
 html,
@@ -14,15 +27,21 @@ body {
 }
 
 body {
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+
+  color: var(--text-color);
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
 }
 
 /* Common
 -------------------------------------------------- */
 
 h1,
-h2 {
+h2,
+h3,
+p {
   margin: 0;
 }
 
@@ -47,21 +66,12 @@ h2 {
 }
 
 .cv {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
   max-width: 800px;
   padding: 20px;
-  background-color: #fff;
-}
-
-.cv p {
-  margin: 0;
-}
-
-.cv p:not(:first-child) {
-  margin-top: 8px;
-}
-
-.block + .block {
-  padding-top: 20px;
 }
 
 /* /Common */
@@ -70,12 +80,26 @@ h2 {
 -------------------------------------------------- */
 
 .title {
-  font-size: 18px;
+  color: var(--title-main-color);
+  font-size: 24px;
+}
+
+.title-frontend {
+  color: var(--subtitle-color);
+  font-size: 20px;
+}
+
+.sub-title-h2 {
+  padding-bottom: 4px;
+  color: var(--title-main-color);
+  font-size: 20px;
 }
 
 .sub-title {
   padding: 0;
-  font-size: 16px;
+
+  color: var(--subtitle-color);
+  font-size: 18px;
 }
 
 .education-title {
@@ -83,6 +107,45 @@ h2 {
 }
 
 /* /Title */
+
+/* Links */
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+
+  text-decoration: underline var(--link-underline) 2px;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+/* /Links */
+
+.period {
+  color: var(--secondary-text-color);
+}
+
+.block {
+  &.__flex {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &.__x8 {
+    gap: 8px;
+  }
+  &.__x12 {
+    gap: 12px;
+  }
+}
+
+.key-skills__cnt {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
 
 .bullet-list {
   padding: 0 0 0 8px;

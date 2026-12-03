@@ -1,0 +1,94 @@
+/* Dark palette for browsers without light-dark() support */
+@supports not (color: light-dark(white, black)) {
+  /* System dark theme, unless light is selected manually */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --yellow: #ffcb53;
+      --site-bg-color: #25221e;
+
+      /* Text colors */
+      --site-title-color: #e8ded0;
+      --site-text-color: #d4d0c8;
+
+      --surface: #403a33;
+
+      /* Header colors */
+      --header-shadow-bg: #5b5a55;
+
+      /* Navigation colors */
+      --navigation-link-bg: #332f2a;
+
+      /* Article colors */
+      --article-blockquote-text: #d4d0c8;
+      --article-link-color: #ffffff;
+      --article-link-color-hover: #d2c7b8;
+      --article-at-yellow-bg: #625b36;
+      --article-at-green-bg: #607449;
+      --article-at-green-color: #d4d0c8;
+      --article-toc-yellow-bg: #625b36;
+      --article-toc-green-bg: #607449;
+      --article-mark-bg: #788d5b;
+
+      /* Post colors */
+      --post-item-link-color: #e8ded0;
+      --post-item-link-hover-color: #d2c7b8;
+
+      /* Devnotes colors */
+      --devnotes-item-link-hover-color: #d2c7b8;
+
+      /* Table colors */
+      --table-bg: #4e473e;
+      --table-top-bg: #474139;
+      --table-border-color: #474139;
+      --table-tr-bg: #554d43;
+
+      /* Code example colors */
+      --code-example-bg: #332f2a;
+    }
+  }
+
+  /* Manually selected dark theme */
+  :root[data-theme="dark"] {
+    --yellow: #ffcb53;
+    --site-bg-color: #25221e;
+
+    /* Text colors */
+    --site-title-color: #e8ded0;
+    --site-text-color: #d4d0c8;
+
+    --surface: #403a33;
+
+    /* Header colors */
+    --header-shadow-bg: #5b5a55;
+
+    /* Navigation colors */
+    --navigation-link-bg: #332f2a;
+
+    /* Article colors */
+    --article-blockquote-text: #d4d0c8;
+    --article-link-color: #ffffff;
+    --article-link-color-hover: #d2c7b8;
+    --article-at-yellow-bg: #625b36;
+    --article-at-green-bg: #607449;
+    --article-at-green-color: #d4d0c8;
+    --article-toc-yellow-bg: #625b36;
+    --article-toc-green-bg: #607449;
+    --article-mark-bg: #788d5b;
+
+    /* Post colors */
+    --post-item-link-color: #e8ded0;
+    --post-item-link-hover-color: #d2c7b8;
+
+    /* Devnotes colors */
+    --devnotes-item-link-hover-color: #d2c7b8;
+
+    /* Table colors */
+    --table-bg: #4e473e;
+    --table-top-bg: #474139;
+    --table-border-color: #474139;
+    --table-tr-bg: #554d43;
+
+    /* Code example colors */
+    --code-example-bg: #332f2a;
+  }
+}
