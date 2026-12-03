@@ -1,2 +1,51 @@
+@page {
+  size: A4 portrait;
+  margin: 12mm 15mm;
+}
+
 @media print {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    font-size: 10pt;
+    line-height: 1.4;
+
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid-page;
+  }
+
+  p,
+  li {
+    orphans: 2;
+    widows: 2;
+  }
+
+  li {
+    break-inside: avoid;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  .avoid-page {
+    break-inside: avoid-page;
+  }
+
+  .no-print {
+    display: none !important;
+  }
 }
