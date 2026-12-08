@@ -1,6 +1,7 @@
 @media (width >= 780px) {
   .footer {
     display: flex;
+    height: 120px;
   }
 
   .footer-title {
