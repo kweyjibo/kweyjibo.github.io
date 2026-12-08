@@ -36,9 +36,11 @@
 
 .about-me__img {
   display: block;
+  width: 100%;
+  height: auto;
 }
 
-/* Skills & work */
+/* Work */
 
 .about-section {
   position: relative;
@@ -61,31 +63,31 @@
   font-size: 26px;
 }
 
-.about-section_i {
-  flex: 1;
-  overflow: hidden;
-
-  border-radius: 8px;
+.about-tx-color_light {
+  color: var(--about-text-secondary-color);
 }
 
-.about-section_t {
-  font-family: var(--font-family-text-manrope);
+/* Skills */
+
+.about-skills_i {
+  background-color: #f1f0e3;
+
+  overflow: hidden; /* border*/
+  border-radius: var(--border-radius);
+}
+
+.about-skills_t {
   color: #594733;
   background-color: var(--about-title-bg);
 }
 
-.about-section_dsc,
-.about-section_t {
+.about-skills_dsc,
+.about-skills_t {
   padding: 12px;
 }
 
-.about-section_dsc {
-  background-color: #f1f0e3;
+.about-skills_dsc {
   color: #59614e;
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
 }
 
-.about-tx-color_light {
-  color: var(--about-text-secondary-color);
-}
+/* /Skills */

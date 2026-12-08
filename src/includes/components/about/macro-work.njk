@@ -1,0 +1,8 @@
+
+{% macro work(title, company, years) %}
+  <div>{{years | safe }}</div>
+  <div>
+    <h4>{{ title }}</h4>
+    <p class="about-tx-color_light">{{ company }}</p>
+  </div>
+{% endmacro %}

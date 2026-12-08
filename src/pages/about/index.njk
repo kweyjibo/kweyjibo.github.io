@@ -49,60 +49,25 @@ dsc: "I'm a frontend developer based in the Netherlands"
   <div class="about-section">
     <h2>Skills</h2>
 
-    <div class="about-section_cnt">
-      <div class="about-section_i">
-        <h3 class="about-section_t">Languages</h3>
-        <div class="about-section_dsc">HTML, CSS, JavaSript, TypeScript</div>
-      </div>
+    <div class="about-skills">
+      {% from "components/about/macro-skills.njk" import skills %}
 
-      <div class="about-section_i">
-        <h3 class="about-section_t">Other</h3>
-        <div class="about-section_dsc">HTML emails, Sass, Stylus, SVG</div>
-      </div>
-
-      <div class="about-section_i">
-        <h3 class="about-section_t">Toolkit</h3>
-        <div class="about-section_dsc">Git, Github Copilot, ParcelJS, Gulp</div>
-      </div>
-
-      <div class="about-section_i">
-        <h3 class="about-section_t">Graphic tools</h3>
-        <div class="about-section_dsc">Figma, Photoshop, Affinity Designer</div>
-      </div>
+      {{ skills("Frontend Tech", "JavaSript, TypeScript, React&nbsp;/&nbsp;Next.js, HTML, CSS") }}
+      {{ skills("Additional Skills", " HTML emails, Sass, Stylus, SVG, animations, AI-assisted Development") }}
+      {{ skills("Toolkit", "Git, Github Copilot, ParcelJS, Gulp") }}
+      {{ skills("Design Tools", "Figma, Photoshop, Affinity Designer") }}
     </div>
 
     <h2>Work</h2>
     <div class="cup-pic"></div>
     <main class="about-section__grid">
-      <div>2022&mdash;&mldr;</div>
-      <div>
-        <h4>Independent Frontend Developer</h4>
-        <p class="about-tx-color_light">Personal Projects/Freelance</p>
-      </div>
+      {% from "components/about/macro-work.njk" import work %}
 
-      <div>2015&mdash;2020</div>
-      <div>
-        <h4>Frontend developer</h4>
-        <p class="about-tx-color_light">OK.RU</p>
-      </div>
-
-      <div>2012&mdash;2013</div>
-      <div>
-        <h4>Frontend developer</h4>
-        <p class="about-tx-color_light">Armada soft</p>
-      </div>
-
-      <div>2009&mdash;2012</div>
-      <div>
-        <h4>Frontend developer</h4>
-        <p class="about-tx-color_light">Instarcom</p>
-      </div>
-
-      <div>2008&mdash;2009</div>
-      <div>
-        <h4>Web developer</h4>
-        <p class="about-tx-color_light">Intermedia</p>
-      </div>
+      {{ work("Independent Frontend Developer", "Personal Projects/Freelance", "2022&mdash;&mldr;") }}
+      {{ work("Frontend developer", "OK.RU", "2015&mdash;2020") }}
+      {{ work("Frontend developer", "Armada soft", "2012&mdash;2013") }}
+      {{ work("Frontend developer", "Instarcom", "2009&mdash;2012") }}
+      {{ work("Web developer", "Intermedia", "2008&mdash;2009") }}
     </main>
   </div>
 </div>

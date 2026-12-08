@@ -1,22 +1,25 @@
 @media (width >= 780px) {
-  .about-section_cnt {
-    display: flex;
-  }
-
-  .about-me {
-    gap: 20px;
-  }
-
-  .about-section_cnt {
-    column-gap: 16px;
-  }
-
   .about-me {
     position: relative;
+    gap: 20px;
   }
 
   .about-me_text {
     font-size: 18px;
     line-height: 1.6;
   }
+
+  .about-me__cnt-img {
+    width: 250px;
+    height: 250px;
+  }
+
+  /* Skills */
+  .about-skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 8px;
+  }
+  /* /Skills */
 }
