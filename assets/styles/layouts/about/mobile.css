@@ -4,11 +4,20 @@
     gap: 12px;
   }
 
-  .about-section_i {
-    margin-bottom: 16px;
-  }
-
   .about-me_text {
     line-height: 1.5;
   }
+
+  .about-me__cnt-img {
+    width: 200px;
+    height: 200px;
+  }
+
+  /* Skills */
+  .about-skills {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-gap);
+  }
+  /* /Skills */
 }

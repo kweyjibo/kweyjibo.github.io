@@ -1,6 +1,7 @@
 @media (width >= 780px) {
   .grid {
     max-width: 1000px;
+    grid-template-rows: auto auto 1fr auto;
     margin: 0 auto;
     padding-left: var(--site-gap);
     padding-right: var(--site-gap);
