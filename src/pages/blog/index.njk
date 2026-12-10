@@ -5,6 +5,7 @@ pagination:
   size: 5
 permalink: "{% if pagination.pageNumber == 0 %}/blog/{% else %}/blog/{{ pagination.pageNumber + 1 }}/{% endif %}"
 section: blog
+description: Articles about life, running, experiences and something good.
 eleventyNavigation:
   key: Blog
   order: 3
@@ -17,12 +18,20 @@ layout: page.njk
   {% if blog.data.image %}
     <div class="article-item_cover">
       <figure class="article-item_figure">
-        <a href="{{ blog.url }}"><img
-          src="{{ blog.url }}{{ blog.data.image }}"
+        <a href="{{ blog.url }}">
+          {% if blog.data.imageCDN %}
+            {% set imageSrc = global.imageCDN ~ blog.data.image %}
+          {% else %}
+            {% set imageSrc = blog.url ~ blog.data.image %}
+          {% endif %}
+          <img
+          src="{{ imageSrc }}"
           alt="{{ blog.data.title }}"
           width="{{ blog.data.imageProp }}"
           class="article-item_img"
-        /></a>
+        />
+      
+      </a>
       </figure>
     </div>
   {% endif %}
